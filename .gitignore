@@ -1,0 +1,17 @@
+*.key.txt
+*.state.json
+*.log
+upload.log
+__pycache__/
+*.pyc
+.cache/
+tmp/
+.venv/
+chimera-temp/
+llmwiki/
+nous-hermes-manim/
+openviking-outline-joplin/
+qvac-chimera/
+qvac-pear-miner-node/
+volunteer-map/
+writing-pages/
